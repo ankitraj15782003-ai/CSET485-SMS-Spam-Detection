@@ -1,0 +1,36 @@
+{
+  "dataset_records": 5574,
+  "ham_records": 4827,
+  "spam_records": 747,
+  "train_records": 4459,
+  "test_records": 1115,
+  "test_size": 0.2,
+  "random_state": 42,
+  "selected_baseline": "Linear SVM",
+  "best_logistic_regression_C": 3.0,
+  "best_logistic_regression_cv_f1": 0.9460914283296884,
+  "tuned_logistic_regression_test_metrics": {
+    "accuracy": 0.9856502242152466,
+    "precision": 0.9586206896551724,
+    "recall": 0.9328859060402684,
+    "f1": 0.9455782312925171
+  },
+  "selected_model_confusion_matrix_labels": [
+    "ham",
+    "spam"
+  ],
+  "selected_model_confusion_matrix": [
+    [
+      963,
+      3
+    ],
+    [
+      7,
+      142
+    ]
+  ],
+  "python": "3.11.18",
+  "scikit_learn": "1.9.1",
+  "pandas": "3.1.2",
+  "numpy": "2.4.6"
+}
